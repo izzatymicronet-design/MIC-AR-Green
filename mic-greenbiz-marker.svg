@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-labelledby="title desc">
+  <title id="title">MIC GreenBiz AR tracking marker</title>
+  <desc id="desc">High contrast, asymmetric black and white image target with a green center badge. Print flat and keep visible to the camera.</desc>
+  <rect width="1200" height="1200" fill="#fff"/>
+  <rect x="48" y="48" width="1104" height="1104" fill="#102e26"/>
+  <rect x="96" y="96" width="1008" height="1008" fill="#fff"/>
+  <!-- Asymmetric feature field; keep the artwork flat and unmodified for target compilation. -->
+  <g fill="#102e26">
+    <path d="M144 144h168v48H192v120h-48zM336 144h48v120h-48zM432 144h96v48h-48v72h-48zM576 144h48v120h-48zM720 144h144v48h-48v72h-48v-72h-48zM912 144h144v48h-96v72h-48z"/>
+    <path d="M144 360h48v144h-48zM240 336h144v48h-96v72h-48zM432 336h48v120h48v48h-96zM576 336h144v48h-48v96h-48v-48h-48zM768 336h48v48h96v48h-96v96h-48zM960 336h96v48h-48v48h48v48h-96v-48h-48v-48h48z"/>
+    <path d="M144 552h96v48h-48v96h-48zM288 528h48v96h48v48h-96zM432 552h48v48h48v48h-96zM576 528h48v48h48v48h-48v48h-48zM720 552h96v48h-48v48h-48zM864 528h48v120h-48zM960 552h96v48h-48v48h-48z"/>
+    <path d="M144 744h48v120h96v48H144zM336 720h96v48h-48v48h48v48h-96v-48h-48v-48h48zM480 744h48v48h48v96h-48v-48h-48zM624 720h48v72h96v48h-96v48h-48zM816 744h96v48h-48v96h-48zM960 720h96v48h-48v48h48v72h-96v-48h48v-48h-48z"/>
+    <path d="M144 936h144v48h-96v72h-48zM336 912h48v96h48v48h-96zM480 936h96v48h-48v72h-48zM624 912h48v96h48v48h-96zM768 936h144v48h-96v72h-48zM960 912h96v48h-48v96h-48z"/>
+  </g>
+  <rect x="450" y="450" width="300" height="300" rx="28" fill="#fff" stroke="#102e26" stroke-width="18"/>
+  <rect x="480" y="480" width="240" height="240" rx="20" fill="#16865c"/>
+  <path d="M515 655l66-139 32 68 33-40 41 111h-34l-20-55-30 38-23-47-29 64z" fill="#dff2a2"/>
+  <text x="600" y="700" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#fff">MIC</text>
+</svg>
